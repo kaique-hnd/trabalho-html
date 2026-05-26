@@ -1,0 +1,81 @@
+.banner-loja{
+    text-align: center;
+    padding: 30px;
+    margin-bottom: 30px;
+}
+
+.categorias{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.categorias button{
+    padding: 10px 20px;
+    border: none;
+    background-color: #003b6f;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.categorias button:hover{
+    background-color: #00509e;
+}
+
+.produtos{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.produto-card{
+    background-color: white;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0px 3px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.produto-card:hover{
+    transform: translateY(-5px);
+}
+
+.produto-card img{
+    width: 100%;
+    border-radius: 10px;
+}
+
+.preco-antigo{
+    text-decoration: line-through;
+    color: #7a7a7a;
+}
+
+.preco{
+    color: #1a3d63;
+    font-size: 24px;
+    font-weight: 800;
+}
+
+.produto-card button{
+    margin-top: 15px;
+    padding: 12px 24px;
+    border: none;
+    background: linear-gradient(135deg, #ff8c00 0%, #ffb347 100%);
+    color: #fff;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+.produto-card button:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 14px 24px rgba(0, 0, 0, 0.16);
+    background: linear-gradient(135deg, #ff9d1f 0%, #ffbf5e 100%);
+}

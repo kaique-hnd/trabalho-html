@@ -1,0 +1,103 @@
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(180deg, #6e6e6e 0%, #000000 100%);
+}
+
+header {
+    background: #013a63;
+    color: #fff;
+    padding: 20px 10px;
+    text-align: center;
+}
+header .subtitulo {
+    margin: 0.4rem auto 0;
+    max-width: 700px;
+    font-size: 1rem;
+    color: #d1e4ff;
+}
+
+nav {
+    background: #0b4a80;
+    padding: 12px 0;
+    text-align: center;
+}
+nav a {
+    color: #fff;
+    margin: 0 14px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.2s ease;
+}
+nav a:hover {
+    color: #ffd700;
+}
+
+.banner-contato{
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.contato-container{
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.info-contato{
+    flex: 1;
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+.formulario{
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+.formulario input,
+.formulario textarea{
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.formulario button{
+    padding: 15px;
+    border: none;
+    background-color: #003b6f;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 16px;
+}
+
+.formulario button:hover{
+    background-color: #00509e;
+}
+
+.redes{
+    margin-top: 25px;
+}
+
+.redes a{
+    display: inline-block;
+    margin-right: 10px;
+    text-decoration: none;
+    color: #003b6f;
+    font-weight: bold;
+}

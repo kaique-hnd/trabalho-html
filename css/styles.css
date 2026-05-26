@@ -1,0 +1,116 @@
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(180deg, #6e6e6e 0%, #000000 100%);
+}
+header {
+    background: #013a63;
+    color: #fff;
+    padding: 20px 10px;
+    text-align: center;
+}
+header .subtitulo {
+    margin: 0.4rem auto 0;
+    max-width: 700px;
+    font-size: 1rem;
+    color: #d1e4ff;
+}
+nav {
+    background: #0b4a80;
+    padding: 12px 0;
+    text-align: center;
+}
+nav a {
+    color: #fff;
+    margin: 0 14px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.2s ease;
+}
+nav a:hover {
+    color: #ffd700;
+}
+main {
+    flex: 1;
+    padding: 30px 20px 40px;
+    max-width: 1100px;
+    margin: auto;
+    background: linear-gradient(180deg, #6e6e6e 0%, #000000 100%);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    border-radius: 12px;
+}
+main h2 {
+    color: #013a63;
+}
+main p {
+    line-height: 1.7;
+    color: #333;
+}
+footer {
+    text-align: center;
+    padding: 15px 0;
+    background: #013a63;
+    color: #fff;
+    width: 100%;
+}
+@media (max-width: 640px) {
+    header {
+        padding: 16px 8px;
+    }
+    nav a {
+        display: inline-block;
+        margin: 8px 10px;
+    }
+    footer {
+        position: static;
+    }
+}
+.destaque {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 24px;
+    margin: 30px 0 0;
+}
+.destaque article {
+    background: #f7faff;
+    border: 1px solid #dfe7f5;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: center;
+}
+.destaque img {
+    width: 100%;
+    max-height: 220px;
+    object-fit: cover;
+    display: block;
+}
+.destaque a {
+    display: inline-block;
+    margin: 18px 0 8px;
+    font-weight: bold;
+    color: #0b4a80;
+    text-decoration: none;
+}
+.destaque a:hover {
+    color: #ff8c00;
+}
+.destaque p {
+    padding: 0 16px 20px;
+    color: #4b5563;
+}
+@media (max-width: 640px) {
+    header {
+        padding: 16px 8px;
+    }
+    nav a {
+        display: inline-block;
+        margin: 8px 10px;
+    }
+    footer {
+        position: static;
+    }
+}
